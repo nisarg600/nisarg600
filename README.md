@@ -64,13 +64,6 @@
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/nisarg600">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nisarg600&repo=Video-Game-Sales-Analyst&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
 
 - 🎮 **Video Game Sales Analyst** – Data analysis and machine learning using Python.
 - 🤖 **AI & Data Science** – Exploring intelligent solutions.
