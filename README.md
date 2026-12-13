@@ -71,6 +71,44 @@
 
 ---
 
+---
+
+## 🏆 Certifications & Achievements
+
+<div align="center">
+
+### 📜 Certifications
+
+</div>
+
+| Certification | Platform | Status |
+|---|---|---|
+| Intro to Git and Linux for Developers | Coursera | ✅ Completed |
+
+<br/>
+
+### 🚀 Project Achievements
+
+- 🎮 Developed **Video Game Sales Analyst** using Python and Machine Learning.
+- 📊 Worked with Pandas, NumPy, Matplotlib and Scikit-learn.
+- 🤖 Explored Machine Learning classification and data visualization.
+- 💻 Practiced programming concepts in C, Java and Python.
+
+### 💡 Technical Interests
+
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-00BFFF?style=flat-square&logo=ai&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-8A2BE2?style=flat-square)
+![Data Science](https://img.shields.io/badge/Data_Science-00C853?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software_Development-0078D4?style=flat-square)
+
+### 🌱 My Learning Journey
+
+- 📚 Continuously learning new technologies.
+- 🎯 Improving problem-solving and development skills.
+- 🚀 Building practical projects and exploring AI innovations.
+
+---
+
 ## 🌐 Connect With Me
 
 <div align="center">
